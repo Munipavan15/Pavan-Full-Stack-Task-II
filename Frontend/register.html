@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workflow Bridge - Register</title>
+
+    <link rel="stylesheet" href="style.css">
+
+   
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="logo">
+            <img src="image.png" alt="Logo">
+            <h2>Create Account</h2>
+            <p>Let's get you started</p>
+        </header>
+
+        <section class="form-box" aria-labelledby="register-heading">
+
+            <h1 id="register-heading" class="sr-only">Register</h1>
+
+            <form id="registerForm">
+
+            
+                <div class="input-box">
+                    <span class="material-icons">person</span>
+
+                    <input type="text" id="name" placeholder="Full Name" required>
+                </div>
+
+                <div class="input-box">
+                    <span class="material-icons">email</span>
+
+                    <input type="email" id="email" placeholder="Email Address" required>
+                </div>
+
+           
+                <div class="input-box">
+                    <span class="material-icons">phone</span>
+
+                    <input type="text" id="mobile" placeholder="Mobile Number" required>
+                </div>
+
+                
+                <div class="input-box">
+                    <span class="material-icons">lock</span>
+
+                    <input type="password" id="password" placeholder="Password" required>
+
+                    <span class="eye" onclick="togglePassword('password', this)">
+                        <span class="material-icons">visibility</span>
+                    </span>
+                </div>
+
+              
+                <div class="input-box">
+                    <span class="material-icons">lock</span>
+
+                    <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+
+                    <span class="eye" onclick="togglePassword('confirmPassword', this)">
+                        <span class="material-icons">visibility</span>
+                    </span>
+                </div>
+
+                
+                <div class="role-section">
+
+                    <h3>Select Your Role</h3>
+
+                    <div class="roles">
+
+                        <label class="role-card">
+                            <input type="radio" name="role" value="Job Seeker">
+                            <span class="material-icons">work</span>
+                            <span>Job Seeker</span>
+                        </label>
+
+                        <label class="role-card">
+                            <input type="radio" name="role" value="Student">
+                            <span class="material-icons">school</span>
+                            <span>Student</span>
+                        </label>
+
+                        <label class="role-card">
+                            <input type="radio" name="role" value="Recruiter">
+                            <span class="material-icons">business</span>
+                            <span>Recruiter</span>
+                        </label>
+
+                    </div>
+
+                </div>
+
+            
+                <p id="registerMessage" class="message"></p>
+
+                
+                <button type="submit" class="btn">
+                    Sign Up
+                </button>
+
+            </form>
+
+            <footer class="bottom-text">
+                Already have an account?
+                <a href="index.html">Login</a>
+            </footer>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

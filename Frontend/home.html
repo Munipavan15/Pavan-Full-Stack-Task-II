@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyPoint - Home</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/icon?family=Material+Icons">
+</head>
+
+<body>
+
+
+    <nav class="navbar">
+
+        <div class="nav-logo">
+            <img src="image.png" alt="Logo">
+            <h2>SkyPoint</h2>
+        </div>
+
+        <button class="logout-btn" onclick="logout()">
+            <span class="material-icons">logout</span>
+            Logout
+        </button>
+
+    </nav>
+
+    <main class="home-container">
+
+        <section class="welcome-box" aria-labelledby="welcome-heading">
+
+            <h1 id="welcome-heading">
+                Welcome,
+                <span id="userName">User</span> 
+            </h1>
+
+            <p>
+                Login Successful
+            </p>
+
+        </section>
+
+        <section class="card-container" aria-label="Dashboard cards">
+
+            <div class="card">
+                <span class="material-icons">person</span>
+                <h3>My Profile</h3>
+                <p>View your profile information.</p>
+            </div>
+
+            <div class="card">
+                <span class="material-icons">menu_book</span>
+                <h3>Courses</h3>
+                <p>Learn new technologies and improve your skills.</p>
+            </div>
+
+            <div class="card">
+                <span class="material-icons">work</span>
+                <h3>Jobs</h3>
+                <p>Browse available job opportunities.</p>
+            </div>
+
+            <div class="card">
+                <span class="material-icons">notifications</span>
+                <h3>Notifications</h3>
+                <p>Stay updated with the latest announcements.</p>
+            </div>
+
+        </section>
+
+        <section class="about-box" aria-labelledby="about-heading">
+
+            <h2 id="about-heading">About SkyPoint</h2>
+
+            <p>
+                SkyPoint helps students and job seekers improve their
+                technical skills, prepare for interviews, and connect with
+                career opportunities. This project demonstrates a simple
+                Register and Login System using HTML, CSS, JavaScript, and
+                Local Storage.
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

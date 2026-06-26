@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyPoint - Login</title>
+
+    
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/icon?family=Material+Icons">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="logo">
+            <img src="image.png" alt="Logo">
+            <h2>SkyPoint</h2>
+        </header>
+
+        <section class="form-box" aria-labelledby="login-heading">
+
+            <h1 id="login-heading">Welcome Back</h1>
+            <p>Login to continue your journey</p>
+
+            <form id="loginForm">
+
+               
+                <div class="input-box">
+                    <span class="material-icons">email</span>
+                    <input
+                        type="email"
+                        id="loginEmail"
+                        placeholder="Email Address"
+                        required>
+                </div>
+
+             
+                <div class="input-box">
+                    <span class="material-icons">lock</span>
+
+                    <input
+                        type="password"
+                        id="loginPassword"
+                        placeholder="Password"
+                        required>
+
+                    <span class="eye" onclick="toggleLoginPassword()">
+                        <span class="material-icons">visibility</span>
+                    </span>
+                </div>
+
+            
+                <p id="loginMessage" class="message"></p>
+
+        
+                <button type="submit" class="btn">
+                    Login
+                </button>
+
+            </form>
+
+           
+            <footer class="bottom-text">
+                Don't have an account?
+                <a href="register.html">Sign Up</a>
+            </footer>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
